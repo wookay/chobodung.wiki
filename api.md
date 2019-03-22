@@ -1,2 +1,2 @@
-https://developer.riotgames.com
-https://dev.twitch.tv
+- https://developer.riotgames.com
+- https://dev.twitch.tv
